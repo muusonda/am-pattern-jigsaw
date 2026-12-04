@@ -3,33 +3,54 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Bra Hugh Puzzle</title>
-  <link rel="stylesheet" href="styles.css?v=piece-mobile-1" />
+  <title>Bra Hugh | Three Jewels Fundraiser Puzzle</title>
+  <meta name="description" content="Play the Three Jewels 2026 End Of Year Fundraiser Bra Hugh puzzle and support the sangha." />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Three Jewels 2026 End Of Year Fundraiser" />
+  <meta property="og:description" content="Play the Bra Hugh puzzle and support Three Jewels." />
+  <meta property="og:url" content="https://muusonda.github.io/am-pattern-jigsaw/bra-hugh.html" />
+  <meta property="og:image" content="https://muusonda.github.io/am-pattern-jigsaw/bra-hugh.jpg" />
+  <meta property="og:image:alt" content="Bra Hugh jigsaw puzzle artwork." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Three Jewels 2026 End Of Year Fundraiser" />
+  <meta name="twitter:description" content="Play the fundraiser puzzle and support Three Jewels." />
+  <meta name="twitter:image" content="https://muusonda.github.io/am-pattern-jigsaw/bra-hugh.jpg" />
+  <link rel="stylesheet" href="styles.css?v=bra-hugh-fundraiser-1" />
 </head>
 <body data-artwork="bra-hugh">
   <main class="game-shell">
     <div id="board" class="board" aria-current="page" aria-label="Jigsaw puzzle board"></div>
+    <button type="button" class="round-control fundraiser-info-toggle" aria-label="Show fundraiser information" title="Fundraiser information"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.5h.01"/></svg></button>
     <div class="floating-controls" aria-label="Puzzle controls">
-      <button type="button" class="round-control" id="showImage" aria-label="Show reference image">
-        <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 2-2 6 6"/></svg>
-      </button>
-      <button type="button" class="round-control" id="ghostBtn" aria-label="Toggle ghost image">
-        <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12c2.4-5 5-7 8-7s5.6 2 8 7c-2.4 5-5 7-8 7s-5.6-2-8-7Z"/><circle cx="12" cy="12" r="2.5"/></svg>
-      </button>
-      <button type="button" class="round-control" id="shuffleBtn" aria-label="Bring loose pieces into view">
-        <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3c4 0 5 10 10 10h3"/><path d="m17 14 3 3-3 3"/><path d="M4 17h3c1.7 0 2.8-1.6 3.7-3.4M14.2 10.4C15.1 8.8 16.2 7 18 7h2"/><path d="m17 4 3 3-3 3"/></svg>
-      </button>
-      <button type="button" class="round-control" id="separateBtn" aria-label="Separate connected pieces">
-        <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="12" cy="12" r="1.4"/><path d="M8.12 8.12 12 12 20 4"/><path d="M8.12 15.88 12 12 20 20"/></svg>
-      </button>
-      <button type="button" class="round-control" id="fullscreenBtn" aria-label="Fullscreen">
-        <svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg>
-      </button>
+      <button type="button" class="round-control" id="showImage" aria-label="Show reference image"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><circle cx="8" cy="9" r="1.5"/><path d="m4 17 5-5 3 3 2-2 6 6"/></svg></button>
+      <button type="button" class="round-control" id="ghostBtn" aria-label="Toggle ghost image"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12c2.4-5 5-7 8-7s5.6 2 8 7c-2.4 5-5 7-8 7s-5.6-2-8-7Z"/><circle cx="12" cy="12" r="2.5"/></svg></button>
+      <button type="button" class="round-control" id="shuffleBtn" aria-label="Bring loose pieces into view"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h3c4 0 5 10 10 10h3"/><path d="m17 14 3 3-3 3"/><path d="M4 17h3c1.7 0 2.8-1.6 3.7-3.4M14.2 10.4C15.1 8.8 16.2 7 18 7h2"/><path d="m17 4 3 3-3 3"/></svg></button>
+      <button type="button" class="round-control" id="separateBtn" aria-label="Separate connected pieces"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="6" cy="18" r="3"/><circle cx="12" cy="12" r="1.4"/><path d="M8.12 8.12 12 12 20 4"/><path d="M8.12 15.88 12 12 20 20"/></svg></button>
+      <button type="button" class="round-control" id="fullscreenBtn" aria-label="Fullscreen"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H4v4M16 4h4v4M20 16v4h-4M4 16v4h4"/></svg></button>
     </div>
-    <div id="imageModal" class="modal" aria-hidden="true"><div class="modal-card"><button type="button" class="modal-close" id="closeModal" aria-label="Close"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><img src="abdullah-ibrahim.jpg" alt="Abdullah Ibrahim artwork"/></div></div>
-    <div id="winToast" class="win-toast" aria-hidden="true"><span class="win-spark" aria-hidden="true"></span><button type="button" id="playAgain" aria-label="Play again"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 11a8 8 0 1 0 1 4"/><path d="M20 5v6h-6"/></svg></button></div>
+    <div id="imageModal" class="modal" aria-hidden="true"><div class="modal-card"><button type="button" class="modal-close" id="closeModal" aria-label="Close"><svg class="control-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button><img src="bra-hugh.jpg" alt="Bra Hugh artwork"/></div></div>
+    <section id="winToast" class="win-toast bra-hugh-win" aria-live="polite"><h2>Puzzle complete!</h2><p>Share your finished Bra Hugh puzzle and help more people discover the Three Jewels fundraiser.</p><div class="win-actions"><button type="button" class="fundraiser-donate" id="shareFinished">Share your puzzle</button><a class="fundraiser-donate" href="https://threejewels.kindful.com/?campaign=1440488" target="_blank" rel="noopener noreferrer">Support Three Jewels</a><button type="button" id="playAgain" aria-label="Play again">Play again</button></div></section>
     <span id="timer" hidden>00:00</span><span id="progressText" hidden>0 / 96 placed</span><span id="progressFill" hidden></span><span id="statusText" hidden></span><span id="finalTime" hidden>00:00</span>
   </main>
-  <script src="app.js?v=piece-mobile-1"></script>
+  <section class="fundraiser-info" aria-labelledby="fundraiserTitle">
+    <button type="button" class="fundraiser-close" aria-label="Close fundraiser information" title="Close">×</button>
+    <h1 id="fundraiserTitle">Three Jewels 2026 End Of Year Fundraiser</h1>
+    <p>More than anything, 2026 has been the year Three Jewels became a truly global, multilingual sangha, connecting people across borders through their shared practice.</p>
+    <p>One thing we don't talk about enough publicly is how much your support makes all of this possible. As an educational nonprofit with a physical home in New York City and a growing global footprint, our work depends on much more than scholarship funding.</p>
+    <p>Behind every class, teacher training, publication, and international teaching trip are the people, spaces, and everyday operations that make sharing the dharma possible.</p>
+    <p>Your generosity supports all of it. Thank you!</p>
+    <a class="fundraiser-donate" href="https://threejewels.kindful.com/?campaign=1440488" target="_blank" rel="noopener noreferrer">Donate</a>
+  </section>
+  <script src="app.js?v=bra-hugh-fundraiser-1"></script>
+  <script>
+    const fundraiserInfo = document.querySelector('.fundraiser-info');
+    document.querySelector('.fundraiser-close').addEventListener('click', () => { fundraiserInfo.hidden = true; });
+    document.querySelector('.fundraiser-info-toggle').addEventListener('click', () => { fundraiserInfo.hidden = false; });
+    document.getElementById('shareFinished').addEventListener('click', async () => {
+      const shareData = { title: document.title, text: 'I completed the Bra Hugh puzzle for Three Jewels’ 2026 fundraiser. Join me and support their work.', url: window.location.href };
+      if (navigator.share) { try { await navigator.share(shareData); } catch (error) { if (error.name !== 'AbortError') console.error(error); } }
+      else { try { await navigator.clipboard.writeText(shareData.text + ' ' + shareData.url); alert('Puzzle link copied. Share it with your message!'); } catch { prompt('Copy your puzzle link to share:', shareData.url); } }
+    });
+  </script>
 </body>
 </html>
